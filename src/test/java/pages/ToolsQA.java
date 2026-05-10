@@ -2,6 +2,7 @@ package pages;
 
 import com.microsoft.playwright.Page;
 import org.testng.annotations.Test;
+import utils.Utility;
 
 public class ToolsQA extends BaseTest{
 
@@ -11,6 +12,7 @@ public class ToolsQA extends BaseTest{
 Page page= getPage();
         page.navigate("date-picker");
         page.locator("#datePickerMonthYearInput").fill("01/01/1989");
+        page.screenshot(Utility.screenshotOption());
 
     }
 

@@ -1,0 +1,14 @@
+{
+  "dropdown_link" : {
+    "primary" : "//a[contains(.,'Dropdown')]",
+    "fallbacks" : [ "//*[@href='dropdown']" ]
+  },
+  "drag_and_drop" : {
+    "primary" : "//*[@href='drag_and_drop']",
+    "fallbacks" : [ ]
+  },
+  "upload" : {
+    "primary" : "//*[@href='upload']",
+    "fallbacks" : [ ]
+  }
+}

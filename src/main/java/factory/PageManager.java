@@ -4,7 +4,7 @@ import com.microsoft.playwright.Page;
 
 public class PageManager {
 
-    private static ThreadLocal<Page> page = new ThreadLocal<>();
+    public static ThreadLocal<Page> page = new ThreadLocal<>();
 
     /**
      * Returns existing page or creates a new one per thread

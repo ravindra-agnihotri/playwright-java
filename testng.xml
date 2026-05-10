@@ -3,13 +3,13 @@
 <suite name="All Test Suite" parallel="classes" thread-count="2">
     <test verbose="2" preserve-order="true" name="/Users/ravindraagnihotri/Documents/playwright.framweork">
         <classes>
-        <!--    <class name="pages.TheInternet">
+        <class name="pages.TheInternet">
                 <parameter name="baseURL" value="https://the-internet.herokuapp.com/"/>
 
-            </class>-->
-            <class name="pages.ToolsQA">
-                <parameter name="baseURL" value="https://demoqa.com/"/>
             </class>
+         <!--   <class name="pages.ToolsQA">
+                <parameter name="baseURL" value="https://demoqa.com/"/>
+            </class>-->
         </classes>
     </test>
 </suite>

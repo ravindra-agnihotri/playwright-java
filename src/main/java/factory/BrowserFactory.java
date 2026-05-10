@@ -3,6 +3,8 @@ package factory;
 import com.microsoft.playwright.*;
 import utils.ConfigParser;
 
+import static factory.BrowserLaunchOptions.launchOptions;
+
 public class BrowserFactory {
 
     private static ThreadLocal<Browser> browser = new ThreadLocal<>();
@@ -44,11 +46,7 @@ public class BrowserFactory {
         return browser.get();
     }
 
-    private static BrowserType.LaunchOptions launchOptions() {
-        return new BrowserType.LaunchOptions()
-                .setSlowMo(Double.parseDouble(ConfigParser.getConfig("SLOW_MO")))
-                .setHeadless(Boolean.parseBoolean(ConfigParser.getConfig("HEADLESS")));
-    }
+
 
     public static void closeBrowser() {
         if (browser.get() != null) {
